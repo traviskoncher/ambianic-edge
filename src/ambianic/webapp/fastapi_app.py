@@ -26,7 +26,7 @@ log = logging.getLogger("uvicorn.error")
 
 description = """
 Ambianic Edge API provides OpenAPI(REST) functions for management and access to detection events.
-This API is mainly intended for secure remote access via [peer.fetch()](https://github.com/ambianic/peerfetch).
+This API is mainly intended for secure remote access via [peer.fetch()](https://github.com/traviskoncher/peerfetch).
 This API is not intended to be exposed as a public web service.
 🚀
 """

@@ -107,7 +107,7 @@ class NotificationHandler:
 
                 # convert args values to JSON format to ensure
                 # smooth conversion to JavaScript values on the UI side
-                # Fix for bug: https://github.com/ambianic/ambianic-edge/issues/397
+                # Fix for bug: https://github.com/traviskoncher/ambianic-edge/issues/397
                 args = url_params["args"]
                 url_params["args"] = jsonify(args)
                 # URL encode all parameters

@@ -15,7 +15,7 @@ def setup_module(module):
 
 
 def test_jsonify_none():
-    """Coverage for bug report: https://github.com/ambianic/ambianic-ui/issues/774"""
+    """Coverage for bug report: https://github.com/traviskoncher/ambianic-ui/issues/774"""
     val = {"a": None}
     json_str = jsonify(val)
     assert "None" not in json_str
